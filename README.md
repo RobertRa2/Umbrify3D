@@ -1,12 +1,5 @@
 # Umbrify 3D: Shadow Projection Lamp Generator
 
-![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-3D-000000?logo=threedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-backend-009688?logo=fastapi&logoColor=white)
-![Status](https://img.shields.io/badge/source%20code-private-lightgrey)
-
 **Umbrify 3D** is a full-stack web application and geometry engine that turns any 2D photo or silhouette into **4 watertight, 3D-printable lamp walls**. When a small LED is placed inside the assembled lamp, the walls cast the original silhouette as a sharp shadow on the surrounding wall. It combines an **AI Photo-to-Silhouette Extractor** with an interactive **3D Lamp Configurator** that exports ready-to-print STL files, designed to dock onto a standard LED base enclosure.
 
 > **Note:** This repository is a project showcase. The source code is private.
